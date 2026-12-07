@@ -4538,6 +4538,15 @@
       "price": "10",
       "taskStatus": "todo",
       "createdAt": "2026-12-07T09:41:38.118Z"
+    },
+    {
+      "id": "t_1796636679800",
+      "projId": "p_1796636324367",
+      "name": "Mango world Front",
+      "done": false,
+      "price": "10",
+      "taskStatus": "todo",
+      "createdAt": "2026-12-07T09:44:39.800Z"
     }
   ],
   "files": [
@@ -7159,5 +7168,5 @@
       "measurementId": "G-HWJ083JXYC"
     }
   },
-  "_savedAt": "2026-12-07T09:43:33.403Z"
+  "_savedAt": "2026-12-07T09:44:59.421Z"
 }
