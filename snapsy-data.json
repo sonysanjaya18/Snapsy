@@ -1,6 +1,21 @@
 {
   "projects": [
     {
+      "id": "p_1796636324367",
+      "client": "Gabriela",
+      "name": "December Task",
+      "price": "",
+      "currency": "USD",
+      "status": "need-work",
+      "startDate": "2026-12-07",
+      "deadline": "",
+      "notes": "",
+      "driveRootId": null,
+      "driveCliId": null,
+      "driveProjId": null,
+      "createdAt": "2026-12-07T09:38:44.367Z"
+    },
+    {
       "id": "p_1795137610309",
       "client": "George",
       "name": "Quick Task",
@@ -7126,5 +7141,5 @@
       "measurementId": "G-HWJ083JXYC"
     }
   },
-  "_savedAt": "2026-11-20T01:22:55.953Z"
+  "_savedAt": "2026-12-07T09:38:45.879Z"
 }
