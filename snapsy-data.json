@@ -4547,6 +4547,15 @@
       "price": "10",
       "taskStatus": "todo",
       "createdAt": "2026-12-07T09:44:39.800Z"
+    },
+    {
+      "id": "t_1796636701678",
+      "projId": "p_1796636324367",
+      "name": "Bossman Drink & Add on",
+      "done": false,
+      "price": "10",
+      "taskStatus": "todo",
+      "createdAt": "2026-12-07T09:45:01.678Z"
     }
   ],
   "files": [
@@ -7168,5 +7177,5 @@
       "measurementId": "G-HWJ083JXYC"
     }
   },
-  "_savedAt": "2026-12-07T09:44:59.421Z"
+  "_savedAt": "2026-12-07T09:45:57.576Z"
 }
