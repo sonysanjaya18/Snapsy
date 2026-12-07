@@ -4520,6 +4520,15 @@
       "price": "11",
       "taskStatus": "invoiced",
       "createdAt": "2026-11-20T01:21:04.634Z"
+    },
+    {
+      "id": "t_1796636453727",
+      "projId": "p_1796636324367",
+      "name": "Dumpling Kitchen - Set",
+      "done": false,
+      "price": "",
+      "taskStatus": "todo",
+      "createdAt": "2026-12-07T09:40:53.727Z"
     }
   ],
   "files": [
@@ -7141,5 +7150,5 @@
       "measurementId": "G-HWJ083JXYC"
     }
   },
-  "_savedAt": "2026-12-07T09:38:45.879Z"
+  "_savedAt": "2026-12-07T09:40:55.241Z"
 }
