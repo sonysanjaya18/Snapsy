@@ -4540,15 +4540,6 @@
       "createdAt": "2026-12-07T09:41:38.118Z"
     },
     {
-      "id": "t_1796636679800",
-      "projId": "p_1796636324367",
-      "name": "Mango world Front",
-      "done": false,
-      "price": "10",
-      "taskStatus": "todo",
-      "createdAt": "2026-12-07T09:44:39.800Z"
-    },
-    {
       "id": "t_1796636701678",
       "projId": "p_1796636324367",
       "name": "Bossman Drink & Add on",
@@ -4574,6 +4565,15 @@
       "price": "7.5",
       "taskStatus": "todo",
       "createdAt": "2026-12-07T09:50:09.824Z"
+    },
+    {
+      "id": "t_1796637140375",
+      "projId": "p_1796636324367",
+      "name": "Mango Worl Update Front & Top Sign",
+      "done": false,
+      "price": "15",
+      "taskStatus": "todo",
+      "createdAt": "2026-12-07T09:52:20.375Z"
     }
   ],
   "files": [
@@ -7195,5 +7195,5 @@
       "measurementId": "G-HWJ083JXYC"
     }
   },
-  "_savedAt": "2026-12-07T09:52:07.981Z"
+  "_savedAt": "2026-12-07T09:53:41.978Z"
 }
