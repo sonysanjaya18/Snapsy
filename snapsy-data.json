@@ -4589,6 +4589,15 @@
       "price": "15",
       "taskStatus": "todo",
       "createdAt": "2026-12-07T09:52:20.375Z"
+    },
+    {
+      "id": "t_1796637574071",
+      "projId": "p_1796637558344",
+      "name": "1 EDM Design",
+      "done": false,
+      "price": "8",
+      "taskStatus": "todo",
+      "createdAt": "2026-12-07T09:59:34.071Z"
     }
   ],
   "files": [
@@ -7210,5 +7219,5 @@
       "measurementId": "G-HWJ083JXYC"
     }
   },
-  "_savedAt": "2026-12-07T09:59:21.599Z"
+  "_savedAt": "2026-12-07T10:00:12.471Z"
 }
